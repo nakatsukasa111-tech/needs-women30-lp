@@ -369,6 +369,11 @@ table{ border-collapse:collapse; }
   .proof b{ font-size:38px; }
   .proof span{ font-size:12.5px; }
 }
+/* 言葉で見せるタイル（「ほとんど」）は2列のスマホで1行に収まるよう少し小さく */
+.proof .proof-word b{ font-size:23px; line-height:1.63; }
+/* ラベル内の語句折り返し用（.proof span の display:block を打ち消す） */
+.proof span.nw{ display:inline-block; margin-top:0; }
+@media (min-width:768px){ .proof .proof-word b{ font-size:26px; line-height:1.83; } }
 .proof-note{ margin-top:26px; font-size:11.5px; line-height:1.9; color:var(--text-mute); }
 .years{
   margin-top:20px; font-family:var(--ff-mn); font-size:19px; line-height:1.75;
@@ -633,8 +638,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><b>徒歩5分</b>JR六甲道駅</li>
       </ul>
       <p class="hero-bridge">
-        <span class="nw">だからこそNeeDSは、</span><br>
-        <em><span class="nw">スポーツ由来の</span><span class="nw">トレーニングメソッド</span></em><span class="nw">です。</span>
+        <span class="nw">NeeDSは、</span><br>
+        <em><span class="nw">プロスポーツの現場から</span><span class="nw">生まれた</span></em><span class="nw">トレーニングメソッドです。</span>
       </p>
       <div class="cta-block hero-cta">
         <a class="btn btn-line" href="https://lin.ee/WEFp411" target="_blank" rel="noopener" data-event="cta_click" data-cta="hero">まずは体の状態を見てもらう<span class="arw" aria-hidden="true">→</span></a>
@@ -723,9 +728,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
 
       <div class="qbox">
+        <!-- 写真は仮（後で本人の写真に差し替え） -->
         <div class="qbox-figs">
-          <img src="images/t02.jpg" alt="プライベートジムNeeDSの女性トレーナー" width="600" height="600" loading="lazy" decoding="async">
-          <img src="images/t03.jpg" alt="プライベートジムNeeDSの女性トレーナー" width="600" height="600" loading="lazy" decoding="async">
+          <img src="images/t02.jpg" alt="トレーナー 塩崎優子" width="600" height="600" loading="lazy" decoding="async">
+          <img src="images/t03.jpg" alt="トレーナー 前北渉" width="600" height="600" loading="lazy" decoding="async">
         </div>
         <p class="qbox-txt">
           <span class="nw">通われている方の大半は、</span><span class="nw">運動の習慣がないまま</span><span class="nw">社会人になった一般の方です。</span><br>
@@ -841,11 +847,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <ul class="proof rv rv-d1">
       <li><b>15<span class="u">年以上</span></b><span>指導実績</span></li>
-      <li><b>90<span class="u">％以上</span></b><span>リピート率</span></li>
-      <li><b>3<span class="u">年以上</span></b><span>平均継続年数</span></li>
+      <li class="proof-word"><b>ほとんど<span class="u">の方が</span></b><span>2回目も来られます</span></li>
+      <li><b>3<span class="u">年以上</span></b><span><span class="nw">続けている方が</span><span class="nw">たくさんいます</span></span></li>
       <li><b>1<span class="u">対1</span></b><span>優しいトレーナーが担当</span></li>
     </ul>
-    <p class="proof-note rv">※ 数値は当社実績です。トレーニングの感じ方・変化には個人差があります。</p>
+    <p class="proof-note rv"><span class="nw">※ 今通われている会員様をもとにした目安です。</span><span class="nw">トレーニングの感じ方・変化には</span><span class="nw">個人差があります。</span></p>
   </div>
 </section>
 
@@ -856,7 +862,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="eyebrow">Trainer <span class="jp">担当するトレーナー</span></p>
       <h2 class="sec-title"><span class="nw">はじめての方こそ、</span><span class="accent"><span class="nw">安心して。</span></span></h2>
       <div class="rule"></div>
-      <p class="years"><span class="nw">だからNeeDSは、</span><em><span class="nw">10年以上</span><span class="nw">選ばれ続けています。</span></em></p>
+      <p class="years"><em><span class="nw">15年以上、</span><span class="nw">体と向き合ってきた</span><span class="nw">トレーナー</span></em><span class="nw">が担当します。</span></p>
     </div>
 
     <div class="staff">
@@ -869,25 +875,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="staff-cmt">「フォームを直す前に、まず体の状態を見ます。プロの現場でも順序は同じです。」</p>
       </article>
 
+      <!-- 写真は仮（後で本人の写真に差し替え） -->
       <article class="rv rv-d1">
         <img class="photo r-square" src="images/t02.jpg"
-             alt="プライベートジムNeeDS 女性トレーナー"
+             alt="プライベートジムNeeDS トレーナー 塩崎優子"
              width="600" height="600" loading="lazy" decoding="async">
-        <h3 class="staff-name">お名前<span class="tag-tmp">仮</span></h3>
-        <p class="staff-role">トレーナー</p>
+        <h3 class="staff-name">塩崎 優子</h3>
+        <p class="staff-role">トレーナー ／ NSCA-CPT・健康運動指導士</p>
         <p class="staff-cmt">「その日の体調に合わせて進めます。きついことはお願いしませんので、ご安心ください。」</p>
       </article>
 
+      <!-- 写真は仮（後で本人の写真に差し替え） -->
+      <!-- コメントは仮（前北さんの文が来たら差し替え） -->
       <article class="rv rv-d2">
         <img class="photo r-square" src="images/t03.jpg"
-             alt="プライベートジムNeeDS トレーナー"
+             alt="プライベートジムNeeDS トレーナー 前北渉"
              width="600" height="600" loading="lazy" decoding="async">
-        <h3 class="staff-name">お名前<span class="tag-tmp">仮</span></h3>
-        <p class="staff-role">トレーナー</p>
-        <p class="staff-cmt">「運動が苦手でも大丈夫です。できることから、一つずつ増やしていきましょう。」</p>
+        <h3 class="staff-name">前北 渉</h3>
+        <p class="staff-role">トレーナー ／ JSPO公認アスレティックトレーナー</p>
+        <p class="staff-cmt">「体の動きをよく見て、一人ひとりに合った進め方を一緒に考えます。」</p>
       </article>
     </div>
-    <p class="staff-note rv">※ 2人目・3人目のお名前とコメントは仮置きです。ご指定いただき次第、差し替えます。</p>
 
     <div class="cta-block rv" style="margin-top:44px;">
       <a class="btn btn-line" href="https://lin.ee/WEFp411" target="_blank" rel="noopener" data-event="cta_click" data-cta="trainer">無料で今の姿勢を見てもらう<span class="arw" aria-hidden="true">→</span></a>
